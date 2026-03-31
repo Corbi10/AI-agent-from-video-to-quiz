@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (por si usas algo JS)
+node_modules/
+
+# Mac
+.DS_Store
